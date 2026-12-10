@@ -1,0 +1,52 @@
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+}
+
+.price-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 15px;
+}
+
+.price-table caption {
+  caption-side: bottom;
+  padding: 12px 20px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 13px;
+  text-align: left;
+}
+
+.price-table th,
+.price-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.price-table thead th {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.price-table tbody th {
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.price-table tbody td {
+  color: var(--color-muted);
+}
+
+.price-table tbody tr:nth-child(even) {
+  background-color: var(--color-page);
+}

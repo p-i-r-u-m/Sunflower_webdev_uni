@@ -1,0 +1,95 @@
+/* 1. Секція з фоновим зображенням */
+.media-photo {
+  position: relative;
+  background-image: url("../../images/video-poster.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 120px 0;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.media-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(20, 20, 20, 0.72);
+}
+
+.media-photo__inner {
+  position: relative;
+  z-index: 1;
+  align-items: center;
+  gap: 20px;
+}
+
+.media-photo__text {
+  max-width: 540px;
+  color: var(--color-page);
+}
+
+.media-photo__actions {
+  margin-top: 8px;
+}
+
+/* 2. Секція з фоновим відео */
+.media-video {
+  position: relative;
+  overflow: hidden;
+  padding: 140px 0;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.media-video__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.media-video::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(20, 20, 20, 0.72);
+  z-index: -1;
+}
+
+.media-video__inner {
+  position: relative;
+  z-index: 1;
+  align-items: center;
+  gap: 20px;
+}
+
+.media-video__text {
+  max-width: 540px;
+  color: var(--color-page);
+}
+
+.media-video__actions {
+  margin-top: 8px;
+}
+
+/* Повага до налаштувань зменшення руху в ОС */
+@media (prefers-reduced-motion: reduce) {
+  .media-video__bg {
+    display: none;
+  }
+
+  .media-video {
+    background: url("../../images/video-poster.jpg") center / cover no-repeat;
+  }
+}
+
+/* Адаптація під мобільні екрани */
+@media (max-width: 600px) {
+  .media-photo,
+  .media-video {
+    padding: 64px 0;
+  }
+}

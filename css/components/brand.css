@@ -1,0 +1,39 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.15;
+  text-decoration: none;
+}
+
+.brand__mark {
+  width: 42px;
+  height: 42px;
+  fill: var(--color-accent);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.brand:hover .brand__mark {
+  transform: rotate(30deg);
+}
+
+.brand__mark--large {
+  width: 60px;
+  height: 60px;
+}
+
+@media (max-width: 600px) {
+  .brand {
+    font-size: 20px;
+  }
+
+  .brand__mark {
+    width: 24px;
+    height: 24px;
+  }
+}

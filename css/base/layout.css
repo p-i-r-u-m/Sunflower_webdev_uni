@@ -1,0 +1,29 @@
+.container {
+  width: var(--container-w);
+  max-width: 1184px;
+  margin: 0 auto;
+}
+
+.container--wide {
+  max-width: 1312px;
+}
+
+.section {
+  padding: var(--section-py) 0;
+}
+
+section[id] {
+  scroll-margin-top: 74px;
+}
+
+/* Утиліта для вертикальних флекс-колонок */
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 16px;
+  }
+}

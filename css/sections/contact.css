@@ -1,0 +1,117 @@
+.contact {
+  --section-py: 80px;
+}
+
+.contact__inner {
+  gap: 48px;
+}
+
+.contact__panels {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.testimonial {
+  justify-content: space-between;
+  gap: 32px;
+  flex: 1 1 340px;
+  padding: 48px 24px;
+  background-color: var(--color-white);
+}
+
+.testimonial__brand,
+.testimonial__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.testimonial__name {
+  margin-bottom: 4px;
+}
+
+.testimonial__quote p {
+  color: var(--color-ink);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.testimonial__author strong {
+  font-family: var(--font-heading);
+}
+
+.testimonial__author p {
+  font-size: 13px;
+}
+
+.testimonial__mark {
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  background-color: var(--color-page);
+  fill: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.contact-form {
+  gap: 20px;
+  flex: 1.6 1 460px;
+  padding: 48px;
+  background-color: var(--color-white);
+}
+
+.contact-form__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.contact-form__row .field {
+  flex: 1 1 200px;
+}
+
+.contact-form__actions {
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.contact-form__privacy {
+  font-size: 13px;
+}
+
+@media (max-width: 1200px) {
+  .contact-form {
+    padding: 36px;
+  }
+}
+
+@media (max-width: 900px) {
+  .contact__panels {
+    flex-direction: column;
+  }
+
+  .testimonial,
+  .contact-form {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact {
+    --section-py: 48px;
+  }
+
+  .testimonial {
+    display: none;
+  }
+
+  .contact-form {
+    padding: 32px 16px;
+  }
+
+  .contact-form__row .field {
+    flex-basis: 100%;
+  }
+}

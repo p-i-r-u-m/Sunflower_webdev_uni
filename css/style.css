@@ -1,0 +1,21 @@
+/* Base */
+@import "./base/variables.css";
+@import "./base/reset.css";
+@import "./base/layout.css";
+@import "./base/animations.css";
+
+/* Components */
+@import "./components/typography.css";
+@import "./components/buttons.css";
+@import "./components/brand.css";
+@import "./components/forms.css";
+@import "./components/tables.css";
+
+/* Sections */
+@import "./sections/navbar.css";
+@import "./sections/about.css";
+@import "./sections/work.css";
+@import "./sections/pricing.css";
+@import "./sections/contact.css";
+@import "./sections/footer.css";
+@import "./sections/media.css";

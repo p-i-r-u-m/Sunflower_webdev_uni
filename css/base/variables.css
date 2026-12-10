@@ -1,0 +1,57 @@
+:root {
+  /* Colors */
+  --color-ink: #141414;
+  --color-muted: #5c5c5c;
+  --color-border: #eaeae6;
+  --color-page: #f7f7f5;
+  --color-white: #ffffff;
+  --color-accent: #ffc700;
+  --color-accent-soft: #fff3c4;
+  --color-accent-hover: #ebba00;
+
+  /* Fonts */
+  --font-body: "Roboto", Arial, sans-serif;
+  --font-heading: "JetBrains Mono", monospace;
+
+  /* Spacing scale (step 8px) */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 32px;
+  --sp-5: 48px;
+
+  /* Radii & Shadows */
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-pill: 999px;
+  --shadow: 0 4px 12px rgba(20, 20, 20, 0.06),
+            0 16px 32px rgba(20, 20, 20, 0.08);
+
+  /* Fluid/Responsive Typography & Spacing */
+  --fs-h1: 56px;
+  --fs-h2: 56px;
+  --fs-h3: 32px;
+  --section-py: 64px;
+  --container-w: 90%;
+
+  /* Animation */
+  --transition: 0.2s ease;
+}
+
+@media (max-width: 1200px) {
+  :root {
+    --fs-h1: 46px;
+    --fs-h2: 46px;
+    --container-w: 92%;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --fs-h1: 30px;
+    --fs-h2: 24px;
+    --fs-h3: 19px;
+    --section-py: var(--sp-5);
+    --container-w: 100%;
+  }
+}

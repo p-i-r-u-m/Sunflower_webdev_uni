@@ -1,0 +1,158 @@
+.pricing__inner {
+  gap: var(--sp-5);
+}
+
+.pricing__heading {
+  text-align: center;
+}
+
+.pricing__plans {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.plan {
+  position: relative;
+  gap: var(--sp-3);
+  flex: 1 1 300px;
+  min-height: 500px;
+  padding: var(--sp-5) var(--sp-3);
+  background-color: var(--color-white);
+  border: 2px solid var(--color-border);
+  transition: background-color var(--transition),
+              border-color var(--transition),
+              transform var(--transition),
+              box-shadow var(--transition);
+}
+
+.plan:hover {
+  background-color: #fcfcfa;
+  border-color: var(--color-ink);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+/* Виділений популярний пакет */
+.plan--featured {
+  border-color: var(--color-accent);
+}
+
+.plan--featured:hover {
+  border-color: var(--color-accent-hover);
+}
+
+.plan__badge {
+  position: absolute;
+  top: -14px;
+  left: var(--sp-3);
+  padding: 4px 12px;
+  background-color: var(--color-accent);
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.plan__intro {
+  gap: var(--sp-1);
+}
+
+.plan__name {
+  color: var(--color-muted);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.plan__price {
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 1.15;
+}
+
+.plan__price span {
+  font-size: 18px;
+  color: var(--color-muted);
+}
+
+.plan__description {
+  font-size: 14px;
+}
+
+.plan__features {
+  gap: var(--sp-1);
+}
+
+.plan__features h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.plan__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-muted);
+}
+
+.plan__list li {
+  position: relative;
+  padding-left: var(--sp-3);
+}
+
+.plan__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-accent);
+}
+
+.plan__action {
+  margin-top: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan {
+    transition: none;
+  }
+
+  .plan:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .pricing__plans {
+    flex-direction: column;
+  }
+
+  .plan {
+    min-height: auto;
+  }
+
+  .plan--featured {
+    order: -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .plan {
+    padding: var(--sp-4) var(--sp-2);
+  }
+
+  .plan__price {
+    font-size: 32px;
+  }
+}

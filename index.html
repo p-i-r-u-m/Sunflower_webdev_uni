@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Sunflower is a UI/UX and brand design agency for web platforms, mobile apps, and SaaS products.">
+    <title>Sunflower — UI/UX &amp; Brand Design Agency</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar" id="top">
+        <div class="container container--wide navbar__inner">
+            <a class="brand" href="#top">
+                <svg class="brand__mark" viewBox="0 0 200 200" aria-hidden="true">
+                    <polygon
+                        points="100,0 110,63 150,13.4 127,73 186.6,50 137,90 200,100 137,110 186.6,150 127,127 150,186.6 110,137 100,200 90,137 50,186.6 73,127 13.4,150 63,110 0,100 63,90 13.4,50 73,73 50,13.4 90,63" />
+                </svg>
+                <span>Sunflower</span>
+            </a>
+
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+            <label class="burger" for="nav-toggle" aria-label="Open navigation menu">
+                <span></span>
+            </label>
+
+            <nav class="nav" aria-label="Main navigation">
+                <ul class="navbar__links">
+                    <li><a class="navbar__link navbar__link--active" href="#about">About</a></li>
+                    <li><a class="navbar__link" href="#work">Work</a></li>
+                    <li><a class="navbar__link" href="#pricing">Pricing</a></li>
+                    <li>
+                        <a class="button button--primary" href="#contact">
+                            <span class="button__arrow" aria-hidden="true">&rsaquo;</span>
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero & Stats -->
+        <section class="section about" id="about">
+            <div class="container stack about__inner">
+                <div class="about__hero">
+                    <div class="stack about__copy">
+                        <h1 class="heading">
+                            UI/UX &amp; brand<span class="heading__line">design agency</span>
+                        </h1>
+                        <p class="about__text">
+                            We bring clarity, structure, and bold visual identity to modern web platforms, mobile apps,
+                            and SaaS products.
+                        </p>
+                        <div class="about__actions">
+                            <a class="button button--primary" href="#contact">
+                                <span class="button__arrow" aria-hidden="true">&rsaquo;</span>
+                                Contact
+                            </a>
+                            <a class="button button--outline" href="#work">Check portfolio</a>
+                        </div>
+                    </div>
+
+                    <div class="about__art" aria-hidden="true">
+                        <svg viewBox="0 0 490 490">
+                            <polygon class="about__ray--soft" transform="rotate(15 245 245)"
+                                points="245,45 265,171 345,71.8 299,191 418.2,145 319,225 445,245 319,265 418.2,345 299,299 345,418.2 265,319 245,445 225,319 145,418.2 191,299 71.8,345 171,265 45,245 171,225 71.8,145 191,191 145,71.8 225,171" />
+                            <polygon class="about__ray--bright"
+                                points="239,49 259,175 339,75.8 293,195 412.2,149 313,229 439,249 313,269 412.2,349 293,303 339,422.2 259,323 239,449 219,323 139,422.2 185,303 65.8,349 165,269 39,249 165,229 65.8,149 185,195 139,75.8 219,175" />
+                        </svg>
+                    </div>
+                </div>
+
+                <ul class="about__stats">
+                    <li class="stat">
+                        <strong>5+</strong>
+                        <span>Launched digital<br>products</span>
+                    </li>
+                    <li class="stat stat--wide">
+                        <strong>92%</strong>
+                        <span>Client satisfaction<br>rate</span>
+                    </li>
+                    <li class="stat stat--wide">
+                        <strong>4.5/5</strong>
+                        <span>Average rating<br>on Clutch</span>
+                    </li>
+                    <li class="stat">
+                        <strong>1.5+</strong>
+                        <span>Years<br>on market</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Lab 4: Background Video Section -->
+        <section class="media-video" aria-label="Agency showreel">
+            <video class="media-video__bg" src="./video/agency-reel.mp4" poster="./images/video-poster.jpg" autoplay
+                muted loop playsinline aria-hidden="true"></video>
+
+            <div class="container stack media-video__inner">
+                <h2 class="heading">Inside our<span class="heading__line">design process</span></h2>
+                <p class="media-video__text">
+                    From rough wireframes to developer-ready design systems — watch how we craft digital products.
+                </p>
+                <div class="media-video__actions">
+                    <a class="button button--primary" href="#contact">
+                        <span class="button__arrow" aria-hidden="true">&rsaquo;</span>
+                        Start a project
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio -->
+        <section class="section work" id="work">
+            <div class="container stack work__inner">
+                <div class="work__intro">
+                    <svg class="work__bolt" viewBox="-8 -8 149 216" aria-hidden="true">
+                        <path d="M77.58 0 0 122.22h55.42V200L133 88.89H77.58Z" />
+                    </svg>
+                    <div class="stack work__intro-copy">
+                        <h2 class="heading">
+                            We grow and improve<span class="heading__line">with you</span>
+                        </h2>
+                        <p>Here are some of our best projects</p>
+                    </div>
+                </div>
+
+                <div class="stack work__projects">
+                    <article class="project" data-category="branding">
+                        <div class="stack project__content">
+                            <ul class="project__tags">
+                                <li>Brand Identity</li>
+                                <li>Merch Design</li>
+                                <li>Social Media</li>
+                            </ul>
+                            <div class="project__copy">
+                                <h3>Local Event on Education</h3>
+                                <p>Event merch and branding for BEST Lviv’s annual forum connecting students, tech
+                                    companies, and educators.</p>
+                            </div>
+                            <a class="button button--primary" href="#contact">
+                                <span class="button__arrow" aria-hidden="true">&rsaquo;</span>
+                                Details
+                            </a>
+                        </div>
+
+                        <div class="project__media">
+                            <img class="project__image" src="./images/local-event.png"
+                                alt="Local Event on Education event photo" width="760" height="507" loading="lazy"
+                                decoding="async">
+                        </div>
+                    </article>
+
+                    <article class="project" data-category="graphic">
+                        <div class="stack project__content">
+                            <ul class="project__tags">
+                                <li>Poster Design</li>
+                                <li>Graphic Design</li>
+                                <li>Typography</li>
+                            </ul>
+                            <div class="project__copy">
+                                <h3>Youth Speak Forum</h3>
+                                <p>Bold promotional poster design and key visual concept created for AIESEC’s global
+                                    youth leadership forum to capture student attention and drive event registration.
+                                </p>
+                            </div>
+                            <a class="button button--primary" href="#contact">
+                                <span class="button__arrow" aria-hidden="true">&rsaquo;</span>
+                                Details
+                            </a>
+                        </div>
+
+                        <div class="project__media">
+                            <img class="project__image project__image--logo" src="./images/youth-speak-forum.png"
+                                alt="Youth Speak Forum poster" width="700" height="700" loading="lazy" decoding="async">
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lab 4: Background Image Banner Section -->
+        <section class="media-photo">
+            <div class="container stack media-photo__inner">
+                <h2 class="heading">Ready to make your<span class="heading__line">product shine?</span></h2>
+                <p class="media-photo__text">
+                    Book a free 30-minute discovery call with our design team in Lviv or online.
+                </p>
+                <div class="media-photo__actions">
+                    <a class="button button--primary" href="#contact">
+                        <span class="button__arrow" aria-hidden="true">&rsaquo;</span>
+                        Book a discovery call
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="section pricing" id="pricing">
+            <div class="container stack pricing__inner">
+                <h2 class="heading pricing__heading">
+                    Simple &amp; Transparent<span class="heading__line">pricing</span>
+                </h2>
+
+                <div class="pricing__plans">
+                    <article class="stack plan">
+                        <div class="stack plan__intro">
+                            <h3 class="plan__name">Brand &amp; Event Kit</h3>
+                            <p class="plan__price">$300 <span>/ prj</span></p>
+                            <p class="plan__description">Ideal for startups, conferences, and communities needing a bold
+                                visual presence.</p>
+                        </div>
+                        <div class="stack plan__features">
+                            <h4>Includes:</h4>
+                            <ul class="plan__list">
+                                <li>Logo &amp; core brand identity</li>
+                                <li>Color palette &amp; typography system</li>
+                                <li>Social media templates (up to 10)</li>
+                                <li>Print posters &amp; merch layouts</li>
+                                <li>Source files in Figma</li>
+                            </ul>
+                        </div>
+                        <a class="button button--outline plan__action" href="#contact">Order Brand Kit</a>
+                    </article>
+
+                    <article class="stack plan plan--featured">
+                        <span class="plan__badge">Most Popular</span>
+                        <div class="stack plan__intro">
+                            <h3 class="plan__name">Product UI/UX</h3>
+                            <p class="plan__price">$2,400 <span>/ prj</span></p>
+                            <p class="plan__description">End-to-end interface design for web platforms, SaaS products,
+                                and mobile apps.</p>
+                        </div>
+                        <div class="stack plan__features">
+                            <h4>Includes:</h4>
+                            <ul class="plan__list">
+                                <li>UX research &amp; user flow mapping</li>
+                                <li>Interactive wireframes</li>
+                                <li>Full UI design (up to 15 screens)</li>
+                                <li>Basic Figma component library</li>
+                                <li>Developer-ready handoff</li>
+                            </ul>
+                        </div>
+                        <a class="button button--primary plan__action" href="#contact">Start UI/UX Project</a>
+                    </article>
+
+                    <article class="stack plan">
+                        <div class="stack plan__intro">
+                            <h3 class="plan__name">Design Retainer</h3>
+                            <p class="plan__price">$3,500 <span>/ mo</span></p>
+                            <p class="plan__description">Ongoing UI/UX, branding, and marketing support as your embedded
+                                design team.</p>
+                        </div>
+                        <div class="stack plan__features">
+                            <h4>Includes:</h4>
+                            <ul class="plan__list">
+                                <li>Unlimited design requests</li>
+                                <li>Full design system maintenance</li>
+                                <li>Fast 48-hour average turnaround</li>
+                                <li>Direct Slack / Telegram communication</li>
+                                <li>Pause or cancel anytime</li>
+                            </ul>
+                        </div>
+                        <a class="button button--outline plan__action" href="#contact">Book Retainer</a>
+                    </article>
+                </div>
+
+                <!-- Таблиця з 5-ї лаби залишається тут без змін -->
+            </div>
+        </section>
+
+
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="container stack contact__inner">
+                <h2 class="heading">Have a project in mind?</h2>
+
+                <div class="contact__panels">
+                    <div class="stack testimonial">
+                        <div class="testimonial__brand">
+                            <svg class="brand__mark brand__mark--large" viewBox="0 0 200 200" aria-hidden="true">
+                                <polygon
+                                    points="100,0 110,63 150,13.4 127,73 186.6,50 137,90 200,100 137,110 186.6,150 127,127 150,186.6 110,137 100,200 90,137 50,186.6 73,127 13.4,150 63,110 0,100 63,90 13.4,50 73,73 50,13.4 90,63" />
+                            </svg>
+                            <div>
+                                <p class="brand testimonial__name">Sunflower</p>
+                                <p>Design that makes your product shine</p>
+                            </div>
+                        </div>
+
+                        <blockquote class="testimonial__quote">
+                            <p>“Working with Sunflower felt effortless. They took a rough concept for our annual tech
+                                conference and turned it into a bold visual identity, merch line, and landing page that
+                                stood out immediately.”</p>
+                        </blockquote>
+
+                        <div class="testimonial__author">
+                            <svg class="testimonial__mark" viewBox="0 0 200 200" aria-hidden="true">
+                                <polygon
+                                    points="100,0 110,63 150,13.4 127,73 186.6,50 137,90 200,100 137,110 186.6,150 127,127 150,186.6 110,137 100,200 90,137 50,186.6 73,127 13.4,150 63,110 0,100 63,90 13.4,50 73,73 50,13.4 90,63" />
+                            </svg>
+                            <div>
+                                <strong>Olena Savchenko</strong>
+                                <p>Event Lead at TechSummit Lviv</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="stack contact-form" action="#" method="post">
+                        <input type="hidden" name="_subject" value="New inquiry from Sunflower website">
+                        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="visually-hidden">
+
+                        <fieldset class="stack form__group">
+                            <legend class="form__legend">Contact details</legend>
+
+                            <div class="contact-form__row">
+                                <div class="stack field">
+                                    <label for="full-name">Full name</label>
+                                    <input id="full-name" name="full_name" type="text" placeholder="Olena Savchenko"
+                                        required>
+                                </div>
+
+                                <div class="stack field">
+                                    <label for="phone">Phone number</label>
+                                    <input id="phone" name="phone" type="tel" placeholder="+380971234567"
+                                        pattern="\+?[0-9]{10,13}" title="Enter phone number in format +380971234567"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="contact-form__row">
+                                <div class="stack field">
+                                    <label for="email">E-mail</label>
+                                    <input id="email" name="email" type="email" placeholder="hello@company.com"
+                                        required>
+                                </div>
+
+                                <div class="stack field">
+                                    <label for="referral">How did you hear about us?</label>
+                                    <select id="referral" name="referral">
+                                        <option value="">Select an option</option>
+                                        <option value="referral">Referral</option>
+                                        <option value="search">Web search</option>
+                                        <option value="social">Social media</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="stack form__group">
+                            <legend class="form__legend">Preferred contact method</legend>
+                            <div class="form__radio-group">
+                                <label class="form__choice" for="contact-telegram">
+                                    <input id="contact-telegram" type="radio" name="contact_method" value="telegram"
+                                        checked>
+                                    <span>Telegram / WhatsApp</span>
+                                </label>
+                                <label class="form__choice" for="contact-call">
+                                    <input id="contact-call" type="radio" name="contact_method" value="call">
+                                    <span>Phone call</span>
+                                </label>
+                                <label class="form__choice" for="contact-email">
+                                    <input id="contact-email" type="radio" name="contact_method" value="email">
+                                    <span>E-mail</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="stack field">
+                            <label for="message">Project details</label>
+                            <textarea id="message" name="message" rows="4" minlength="10" maxlength="500"
+                                placeholder="Tell us about your product, goals, and timeline..." required></textarea>
+                        </div>
+
+                        <label class="form__choice form__choice--checkbox" for="privacy-agree">
+                            <input id="privacy-agree" type="checkbox" name="privacy_agree" required>
+                            <span>I consent to the processing of personal data and agree to the Privacy Policy.</span>
+                        </label>
+
+                        <div class="stack contact-form__actions">
+                            <button class="button button--primary" type="submit">Proceed with call booking</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container container--wide footer__inner">
+            <div class="stack footer__column">
+                <a class="brand" href="#top">
+                    <svg class="brand__mark" viewBox="0 0 200 200" aria-hidden="true">
+                        <polygon
+                            points="100,0 110,63 150,13.4 127,73 186.6,50 137,90 200,100 137,110 186.6,150 127,127 150,186.6 110,137 100,200 90,137 50,186.6 73,127 13.4,150 63,110 0,100 63,90 13.4,50 73,73 50,13.4 90,63" />
+                    </svg>
+                    <span>Sunflower</span>
+                </a>
+                <address class="stack footer__address">
+                    <p>Lviv, Ukraine — 12 Stryiska St, Office 402</p>
+                    <p><a href="mailto:hello@sunflower.design">hello@sunflower.design</a></p>
+                    <p><a href="tel:+380000000000">+38 (000) 000-00-00</a></p>
+                    <p class="footer__hours">Mon – Fri, 10:00 – 19:00 (EET)</p>
+                </address>
+            </div>
+
+            <nav class="stack footer__column" aria-label="Footer navigation">
+                <h2>Navigation</h2>
+                <ul class="stack footer__links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="stack footer__column">
+                <h2>Social media</h2>
+                <ul class="stack footer__links">
+                    <li><a href="#">Behance</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

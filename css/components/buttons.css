@@ -1,0 +1,78 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-1);
+  min-height: 44px;
+  padding: 10px var(--sp-3);
+  border: 2px solid transparent;
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--transition),
+              border-color var(--transition),
+              transform var(--transition);
+}
+
+.button__arrow {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.button--primary {
+  background-color: var(--color-accent);
+}
+
+.button--primary:hover {
+  background-color: var(--color-accent-hover);
+}
+
+.button--outline {
+  border-color: var(--color-accent);
+  background-color: transparent;
+}
+
+.button--outline:hover {
+  background-color: var(--color-accent-soft);
+}
+
+/* Інтерактивні стани */
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+
+  .button:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .button {
+    display: flex;
+    width: 100%;
+  }
+}

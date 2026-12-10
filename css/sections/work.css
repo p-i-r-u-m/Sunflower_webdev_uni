@@ -1,0 +1,147 @@
+.work__inner {
+  gap: 80px;
+}
+
+.work__intro {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 64px;
+}
+
+.work__bolt {
+  width: 120px;
+  fill: var(--color-accent-soft);
+  stroke: var(--color-accent);
+  stroke-width: 12;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.work__intro-copy {
+  gap: 16px;
+}
+
+.work__projects {
+  gap: 32px;
+}
+
+.project {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 16px 0;
+}
+
+.project__content {
+  align-items: flex-start;
+  gap: 16px;
+  flex: 1 1 420px;
+}
+
+.project__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project__tags li {
+  padding: 4px 14px;
+  border: 1px solid var(--color-accent-soft);
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.project__copy h3 {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--fs-h3);
+  line-height: 1.15;
+}
+
+.project__copy p {
+  max-width: 460px;
+}
+
+.project__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 400px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.project__image {
+  width: 100%;
+  height: 267px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.project:hover .project__image {
+  transform: scale(1.05);
+}
+
+.project__image--logo {
+  height: auto;
+  max-width: 350px;
+  object-fit: contain;
+}
+
+.project__image--logo {
+  height: auto;
+  max-width: 350px;
+  object-fit: contain;
+}
+
+@media (max-width: 1200px) {
+  .work__inner {
+    gap: 56px;
+  }
+
+  .work__intro {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .work__intro {
+    gap: 24px;
+  }
+
+  .work__bolt {
+    width: 88px;
+  }
+
+  .project {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .project__content,
+  .project__media {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .work__bolt {
+    display: none;
+  }
+
+  .work__projects {
+    gap: 64px;
+  }
+
+  .project__image {
+    height: auto;
+  }
+}

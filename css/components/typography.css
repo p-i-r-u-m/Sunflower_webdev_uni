@@ -1,0 +1,14 @@
+.heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--fs-h1);
+  line-height: 1.05;
+}
+
+h2.heading {
+  font-size: var(--fs-h2);
+}
+
+.heading__line {
+  display: block;
+}
